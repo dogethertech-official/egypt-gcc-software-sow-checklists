@@ -1,0 +1,9 @@
+Decision,Question,Your answer,Acceptance check
+Customer task,What should a visitor be able to understand or do on the site?,,Try the task on a phone with a new visitor
+Pages,Which services and locations need their own pages?,,Match each page to an approved service and content owner
+Content ownership,Who supplies and approves text images and legal notices?,,Record approval before publication
+Enquiry route,Who receives an enquiry and how is it confirmed?,,Send a test enquiry and confirm actual receipt
+Languages,Which language versions need full content and review?,,Check equivalent pages and working language links
+Integrations,Which third-party account or API is required?,,Verify account access scope fees and failure handling
+Editing,Who needs to update content after launch?,,Test the agreed edit on the delivered site
+Handover,Who owns domain hosting analytics backups and support?,,Record account ownership and a restoration test
