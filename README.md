@@ -11,11 +11,16 @@ Maintained by **[DoGether Tech (دوجيذر تك)](https://dogethertech.com/sof
 - [POS Thermal Printer & Hardware Compatibility Checker](https://dogethertech.com/tools/pos-hardware-compatibility)
 - [ERP 5-Year Seat & FX Escalation Calculator](https://dogethertech.com/tools/erp-seat-fx-escalation-calculator)
 - [E-Commerce Commission Calculator (0% Custom vs SaaS)](https://dogethertech.com/tools/ecommerce-commission-calculator)
+- [Egypt Payment & Shipping Fees Calculator (Paymob / Fawry / InstaPay / Bosta)](https://dogethertech.com/tools/egypt-payment-shipping-fees-calculator)
+- [Egypt Payroll, Social Insurance (Law 148/2019) & Tax Calculator](https://dogethertech.com/hr-payroll-software#egypt-payroll-tax-calculator)
 - [Software Scope & MVP Calculator](https://dogethertech.com/tools/scope-calculator)
 
 ## Engineering Pillars & Regional Guides
 - [Software Company in Egypt (دليل اختيار شركة برمجة في مصر)](https://dogethertech.com/software-company)
+- [Software Companies in Egypt — 2026 Neutral Benchmark (EN)](https://dogethertech.com/en/egypt/software-companies)
+- [Website Development Cost in Egypt — 2026 Engineering Drivers (EN)](https://dogethertech.com/en/egypt/website-development-cost)
 - [Software Company in Cairo — Ain Shams Branch (شركة برمجة في القاهرة)](https://dogethertech.com/software-company/cairo)
+- [Custom HR & ZKTeco Payroll Software (Egypt)](https://dogethertech.com/hr-payroll-software) · [Custom CRM & WhatsApp API](https://dogethertech.com/crm-software) · [Pharmacy Software (GS1 + ETA)](https://dogethertech.com/pharmacy-software)
 - [Saudi Arabia ZATCA ERP & Software Systems](https://dogethertech.com/gulf-software/saudi-arabia/erp-system) · [Riyadh Web & Software Engineering (EN)](https://dogethertech.com/en/saudi-arabia/riyadh/website-design)
 - [WhatsApp Cloud API & Self-Hosted n8n Automation](https://dogethertech.com/ai-automation-software)
 - [Flutter Mobile App Engineering in Egypt](https://dogethertech.com/services/mobile-app)
@@ -59,9 +64,10 @@ Maintained by **[DoGether Tech (دوجيذر تك)](https://dogethertech.com/sof
 ## Related MIT Libraries by DoGether Tech
 - [`web-bluetooth-escpos-arabic`](https://github.com/dogethertech-official/web-bluetooth-escpos-arabic) — Zero-dependency Web Bluetooth ESC/POS thermal printer driver with 1-bit Arabic rasterization.
 - [`zatca-phase2-tlv-validator`](https://github.com/dogethertech-official/zatca-phase2-tlv-validator) — Saudi ZATCA Phase 1 & Phase 2 TLV QR encoder, decoder, and validator.
-- [`egypt-eta-ereceipt-hasher`](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher) — Egypt ETA e-Receipt (Law 206/2020) canonical serializer & SHA-256 UUID generator.
+- [`egypt-eta-ereceipt-hasher`](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher) — Egypt ETA e-Receipt (Law 206/2020) canonical serializer & SHA-256 UUID generator ([npm](https://www.npmjs.com/package/@dogethertech/egypt-eta-ereceipt-hasher)).
+- [`egypt-payroll-law148-calculator`](https://github.com/dogethertech-official/egypt-payroll-law148-calculator) — Egypt Social Insurance (Law 148/2019), Payroll Tax (Law 7/2024) & Labor Law 12/2003 overtime calculator.
 
 ## Contact
 - Website: https://dogethertech.com
-- Email: `dogethertech@gmail.com`
+- Email: `info@dogethertech.com` · `dogethertech@gmail.com`
 - License: MIT
