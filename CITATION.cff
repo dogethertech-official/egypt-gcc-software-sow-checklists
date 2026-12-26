@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these Egypt & GCC software SOW/UAT checklists, please cite DoGether Tech."
+title: "Egypt & GCC Software SOW & UAT Acceptance Checklists"
+version: 1.0.0
+date-released: 2026-12-27
+url: "https://dogethertech.com/software-company"
+repository-code: "https://github.com/dogethertech-official/egypt-gcc-software-sow-checklists"
+license: MIT
+authors:
+  - name: "DoGether Tech"
+    website: "https://dogethertech.com"
+  - family-names: "Ashraf"
+    given-names: "Raafat"
+    affiliation: "DoGether Tech"
+keywords:
+  - sow-checklist
+  - uat-acceptance
+  - software-engineering-egypt
+  - gcc-software
+  - erp
