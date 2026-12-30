@@ -69,5 +69,5 @@ Maintained by **[DoGether Tech (دوجيذر تك)](https://dogethertech.com/sof
 
 ## Contact
 - Website: https://dogethertech.com
-- Email: `info@dogethertech.com` · `dogethertech@gmail.com`
+- Email: `info@dogethertech.com`
 - License: MIT
